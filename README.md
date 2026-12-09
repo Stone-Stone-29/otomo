@@ -22,5 +22,5 @@
 - **日時・場所の自動取得＆編集**: 撮影時の日付と現在地（地名・駅名など）を自動取得。テキストをタップして手動で修正することも可能です。
 - **MP4動画としてローカル保存**: 写真・音声・テキスト・ビジュアライザーを1本の10秒MP4動画に合成し、端末のギャラリー（Movies）へ直接保存します。
 
-<img width="1000" height="42.105" alt="Available on Android" src="https://github.com/user-attachments/assets/30682c45-468c-4ff8-bb58-9f59f0ef57ac" />
+<img width="2850" height="1000" alt="Available on Android" src="https://github.com/user-attachments/assets/30682c45-468c-4ff8-bb58-9f59f0ef57ac" />
 > Android ロボットは、Google が作成および提供している作品から複製または変更したものであり、[クリエイティブ・コモンズ](https://creativecommons.org/licenses/by/3.0/) 表示 3.0 ライセンスに記載された条件に従って使用しています。
