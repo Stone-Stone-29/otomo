@@ -1,3 +1,4 @@
+<img width="788" height="788" alt="スタート" src="https://github.com/user-attachments/assets/29950b6c-6e08-4747-bed0-d1c41a354cc1" />
 # otomo
 
 > **音を残す、旅の"お供"。**
